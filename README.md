@@ -2,7 +2,7 @@
 
 # Aly Sibak
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=540&lines=CS+(Honours%2C+Co-op)+%40+Guelph;Two+production+co-op+terms+shipped;Open+to+Winter+2027+software+engineering+co-op" alt="" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=540&lines=CS+(Honours%2C+Co-op)+%40+Guelph;Two+production+co-op+terms+shipped" alt="" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://alysibak.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aly-sibak-721b85252/)
@@ -14,10 +14,11 @@
 
 | Project | | Built with |
 |---|---|---|
-| **[CarInfo](https://carinfo-client.vercel.app)** · [src](https://github.com/alysibak/carinfo) | Vehicle research over 28,000 EPA records | `React` `TypeScript` `Express` `Postgres` |
-| **[Mizan](https://mizan-sandy-eight.vercel.app)** · [src](https://github.com/alysibak/mizan) | Wealth tracker with a rules-based engine | `Next.js` `TypeScript` `Drizzle` |
-| **[TimeVault](https://timevault-web.onrender.com)** · [src](https://github.com/alysibak/TimeVault) | 57,000 First World War court-martial records | `Flask` `Python` `Postgres` `JWT` |
-| **[Bystander](https://devpost.com/software/bystander)** · [src](https://github.com/hackcanada2026-aaaa/bystander) | 🏆 Best Use of Presage — HackCanada 2026 | `React` `Node` `Gemini` |
+| **[CarInfo](https://carinfo-client.vercel.app)** · [src](https://github.com/alysibak/carinfo) | Canadian car research, over 37,000 vehicle versions | `React` `TypeScript` `Express` `Postgres` |
+| **[Neighbourhood Today](https://311-psi.vercel.app)** | Six Canadian cities' open data, turned into everyday answers | `Python` `GeoPandas` `Next.js` `TypeScript` |
+| **[Bystander](https://devpost.com/software/bystander)** · [src](https://github.com/hackcanada2026-aaaa/bystander) | 🏆 Best Use of Presage Technologies, HackCanada 2026 (team of 4) | `React` `Node` `Gemini` |
+| **[TimeVault](https://timevault-web.onrender.com)** · [src](https://github.com/alysibak/TimeVault) | Over 57,000 WWI military records (course team of 8) | `Flask` `Python` `Postgres` `JWT` |
+| **[Mizan](https://mizan-sandy-eight.vercel.app)** · [src](https://github.com/alysibak/mizan) | Free zakat calculator and yearly tracker | `Next.js` `TypeScript` `Drizzle` |
 
 ---
 
